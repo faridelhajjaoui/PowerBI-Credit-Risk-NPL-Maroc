@@ -1,0 +1,801 @@
+﻿Client_ID;Age;Revenu_Mensuel_MAD;Secteur_Activite;Situation_Familiale;Ville
+CL0001;45;9959;Privé (Salarié);Marié(e);Rabat
+CL0002;66;3626;Retraité;Célibataire;Oujda
+CL0003;60;24061;Commerçant / TNS;Célibataire;Oujda
+CL0004;42;12795;Privé (Salarié);Célibataire;Oujda
+CL0005;45;17141;Public / Fonctionnaire;Célibataire;Casablanca
+CL0006;67;11524;Public / Fonctionnaire;Marié(e);Meknès
+CL0007;38;10609;Public / Fonctionnaire;Divorcé(e);Tanger
+CL0008;64;35530;Profession Libérale;Marié(e);Fès
+CL0009;30;11196;Privé (Salarié);Célibataire;Rabat
+CL0010;43;16059;Commerçant / TNS;Célibataire;Casablanca
+CL0011;23;8868;Public / Fonctionnaire;Célibataire;Marrakech
+CL0012;30;7297;Retraité;Célibataire;Fès
+CL0013;51;28718;Profession Libérale;Célibataire;Meknès
+CL0014;54;7292;Public / Fonctionnaire;Célibataire;Casablanca
+CL0015;60;16553;Public / Fonctionnaire;Marié(e);Agadir
+CL0016;27;11232;Public / Fonctionnaire;Divorcé(e);Agadir
+CL0017;44;7476;Privé (Salarié);Marié(e);Tanger
+CL0018;56;7417;Privé (Salarié);Marié(e);Tanger
+CL0019;23;5645;Privé (Salarié);Marié(e);Meknès
+CL0020;48;14897;Public / Fonctionnaire;Célibataire;Meknès
+CL0021;65;7072;Privé (Salarié);Célibataire;Tanger
+CL0022;32;7354;Public / Fonctionnaire;Marié(e);Rabat
+CL0023;52;9521;Public / Fonctionnaire;Célibataire;Rabat
+CL0024;40;8662;Privé (Salarié);Marié(e);Casablanca
+CL0025;39;10514;Privé (Salarié);Marié(e);Marrakech
+CL0026;48;25915;Commerçant / TNS;Célibataire;Casablanca
+CL0027;30;8208;Public / Fonctionnaire;Célibataire;Marrakech
+CL0028;62;15694;Privé (Salarié);Marié(e);Meknès
+CL0029;34;13524;Privé (Salarié);Célibataire;Fès
+CL0030;49;13893;Public / Fonctionnaire;Célibataire;Casablanca
+CL0031;30;10456;Privé (Salarié);Marié(e);Casablanca
+CL0032;47;9712;Public / Fonctionnaire;Marié(e);Marrakech
+CL0033;26;13470;Public / Fonctionnaire;Célibataire;Oujda
+CL0034;55;4036;Retraité;Marié(e);Meknès
+CL0035;23;5125;Retraité;Marié(e);Meknès
+CL0036;41;22973;Profession Libérale;Marié(e);Agadir
+CL0037;53;12577;Privé (Salarié);Marié(e);Oujda
+CL0038;38;13570;Public / Fonctionnaire;Marié(e);Marrakech
+CL0039;36;13166;Commerçant / TNS;Marié(e);Meknès
+CL0040;27;7600;Privé (Salarié);Divorcé(e);Oujda
+CL0041;63;12283;Public / Fonctionnaire;Célibataire;Tanger
+CL0042;48;17226;Privé (Salarié);Marié(e);Oujda
+CL0043;50;14646;Public / Fonctionnaire;Célibataire;Rabat
+CL0044;24;8471;Retraité;Célibataire;Agadir
+CL0045;28;6705;Public / Fonctionnaire;Célibataire;Tanger
+CL0046;31;17451;Commerçant / TNS;Divorcé(e);Fès
+CL0047;55;16312;Privé (Salarié);Divorcé(e);Casablanca
+CL0048;63;5990;Privé (Salarié);Célibataire;Agadir
+CL0049;47;9299;Privé (Salarié);Célibataire;Fès
+CL0050;35;9072;Public / Fonctionnaire;Marié(e);Casablanca
+CL0051;31;9475;Retraité;Marié(e);Rabat
+CL0052;35;17972;Commerçant / TNS;Célibataire;Oujda
+CL0053;53;9820;Retraité;Marié(e);Meknès
+CL0054;63;43734;Profession Libérale;Marié(e);Tanger
+CL0055;33;8757;Privé (Salarié);Divorcé(e);Marrakech
+CL0056;26;6213;Retraité;Célibataire;Tanger
+CL0057;56;15895;Public / Fonctionnaire;Marié(e);Rabat
+CL0058;60;11088;Public / Fonctionnaire;Marié(e);Fès
+CL0059;26;16812;Public / Fonctionnaire;Marié(e);Marrakech
+CL0060;60;21350;Privé (Salarié);Marié(e);Meknès
+CL0061;41;8944;Privé (Salarié);Marié(e);Rabat
+CL0062;28;8932;Public / Fonctionnaire;Célibataire;Marrakech
+CL0063;56;39917;Profession Libérale;Marié(e);Rabat
+CL0064;40;13916;Privé (Salarié);Marié(e);Oujda
+CL0065;35;12204;Public / Fonctionnaire;Célibataire;Rabat
+CL0066;63;13984;Privé (Salarié);Marié(e);Meknès
+CL0067;45;7259;Public / Fonctionnaire;Célibataire;Agadir
+CL0068;41;41838;Profession Libérale;Célibataire;Casablanca
+CL0069;67;7982;Public / Fonctionnaire;Marié(e);Marrakech
+CL0070;33;11558;Retraité;Marié(e);Oujda
+CL0071;23;5451;Commerçant / TNS;Marié(e);Meknès
+CL0072;46;14414;Public / Fonctionnaire;Célibataire;Rabat
+CL0073;29;17081;Public / Fonctionnaire;Marié(e);Oujda
+CL0074;47;17079;Profession Libérale;Célibataire;Meknès
+CL0075;43;7217;Commerçant / TNS;Marié(e);Agadir
+CL0076;37;25408;Commerçant / TNS;Divorcé(e);Oujda
+CL0077;23;14192;Commerçant / TNS;Marié(e);Oujda
+CL0078;34;13977;Public / Fonctionnaire;Marié(e);Casablanca
+CL0079;29;11311;Privé (Salarié);Célibataire;Tanger
+CL0080;37;17187;Public / Fonctionnaire;Marié(e);Marrakech
+CL0081;43;38570;Profession Libérale;Marié(e);Casablanca
+CL0082;41;4768;Privé (Salarié);Marié(e);Fès
+CL0083;51;9490;Privé (Salarié);Marié(e);Marrakech
+CL0084;47;16749;Public / Fonctionnaire;Célibataire;Casablanca
+CL0085;55;10645;Privé (Salarié);Célibataire;Rabat
+CL0086;54;9232;Privé (Salarié);Marié(e);Marrakech
+CL0087;57;15985;Commerçant / TNS;Célibataire;Marrakech
+CL0088;66;9797;Privé (Salarié);Célibataire;Meknès
+CL0089;60;40522;Profession Libérale;Divorcé(e);Rabat
+CL0090;48;16342;Privé (Salarié);Marié(e);Fès
+CL0091;33;13538;Public / Fonctionnaire;Marié(e);Tanger
+CL0092;57;20502;Commerçant / TNS;Marié(e);Oujda
+CL0093;30;17587;Commerçant / TNS;Marié(e);Agadir
+CL0094;36;8873;Privé (Salarié);Célibataire;Casablanca
+CL0095;32;5981;Commerçant / TNS;Célibataire;Meknès
+CL0096;24;14093;Privé (Salarié);Célibataire;Casablanca
+CL0097;31;18422;Privé (Salarié);Marié(e);Fès
+CL0098;25;20438;Privé (Salarié);Marié(e);Oujda
+CL0099;43;13143;Public / Fonctionnaire;Marié(e);Fès
+CL0100;48;15515;Public / Fonctionnaire;Marié(e);Marrakech
+CL0101;30;8962;Public / Fonctionnaire;Marié(e);Agadir
+CL0102;24;19708;Privé (Salarié);Célibataire;Fès
+CL0103;28;15271;Privé (Salarié);Marié(e);Casablanca
+CL0104;50;21216;Privé (Salarié);Célibataire;Rabat
+CL0105;51;9454;Retraité;Célibataire;Rabat
+CL0106;48;16182;Public / Fonctionnaire;Célibataire;Marrakech
+CL0107;47;20380;Privé (Salarié);Marié(e);Tanger
+CL0108;34;13019;Commerçant / TNS;Marié(e);Casablanca
+CL0109;27;12721;Public / Fonctionnaire;Célibataire;Casablanca
+CL0110;56;8810;Public / Fonctionnaire;Célibataire;Fès
+CL0111;59;8800;Public / Fonctionnaire;Marié(e);Agadir
+CL0112;37;12222;Public / Fonctionnaire;Célibataire;Casablanca
+CL0113;66;10718;Retraité;Marié(e);Meknès
+CL0114;58;39160;Profession Libérale;Marié(e);Tanger
+CL0115;37;7054;Privé (Salarié);Marié(e);Fès
+CL0116;65;28575;Profession Libérale;Marié(e);Meknès
+CL0117;45;22970;Profession Libérale;Célibataire;Marrakech
+CL0118;28;7643;Public / Fonctionnaire;Marié(e);Rabat
+CL0119;66;36591;Profession Libérale;Marié(e);Marrakech
+CL0120;65;13503;Privé (Salarié);Marié(e);Rabat
+CL0121;67;33922;Profession Libérale;Célibataire;Marrakech
+CL0122;43;27175;Profession Libérale;Marié(e);Casablanca
+CL0123;45;12356;Privé (Salarié);Marié(e);Meknès
+CL0124;65;17969;Public / Fonctionnaire;Célibataire;Rabat
+CL0125;38;12112;Public / Fonctionnaire;Marié(e);Fès
+CL0126;37;19070;Privé (Salarié);Marié(e);Meknès
+CL0127;47;15822;Profession Libérale;Marié(e);Fès
+CL0128;58;32327;Profession Libérale;Célibataire;Meknès
+CL0129;33;11650;Public / Fonctionnaire;Marié(e);Meknès
+CL0130;37;8425;Privé (Salarié);Divorcé(e);Marrakech
+CL0131;26;20032;Privé (Salarié);Marié(e);Rabat
+CL0132;43;7698;Public / Fonctionnaire;Célibataire;Rabat
+CL0133;35;16848;Public / Fonctionnaire;Marié(e);Agadir
+CL0134;44;7452;Privé (Salarié);Célibataire;Meknès
+CL0135;41;4808;Retraité;Divorcé(e);Casablanca
+CL0136;56;12705;Privé (Salarié);Marié(e);Casablanca
+CL0137;36;14112;Privé (Salarié);Célibataire;Fès
+CL0138;26;27736;Commerçant / TNS;Marié(e);Fès
+CL0139;49;8841;Privé (Salarié);Célibataire;Marrakech
+CL0140;51;4909;Retraité;Divorcé(e);Meknès
+CL0141;50;8066;Retraité;Divorcé(e);Fès
+CL0142;57;16882;Public / Fonctionnaire;Marié(e);Fès
+CL0143;30;21939;Privé (Salarié);Célibataire;Tanger
+CL0144;38;18596;Privé (Salarié);Marié(e);Meknès
+CL0145;64;6304;Public / Fonctionnaire;Célibataire;Oujda
+CL0146;58;6779;Public / Fonctionnaire;Célibataire;Marrakech
+CL0147;52;17192;Privé (Salarié);Marié(e);Fès
+CL0148;40;11083;Privé (Salarié);Célibataire;Marrakech
+CL0149;24;11486;Public / Fonctionnaire;Marié(e);Rabat
+CL0150;35;11119;Public / Fonctionnaire;Divorcé(e);Marrakech
+CL0151;26;4887;Retraité;Célibataire;Oujda
+CL0152;48;16453;Public / Fonctionnaire;Célibataire;Casablanca
+CL0153;47;8179;Public / Fonctionnaire;Divorcé(e);Oujda
+CL0154;52;6106;Privé (Salarié);Célibataire;Casablanca
+CL0155;33;11673;Retraité;Marié(e);Marrakech
+CL0156;29;9723;Public / Fonctionnaire;Divorcé(e);Casablanca
+CL0157;53;9331;Commerçant / TNS;Divorcé(e);Rabat
+CL0158;66;23652;Commerçant / TNS;Marié(e);Meknès
+CL0159;32;17645;Public / Fonctionnaire;Célibataire;Casablanca
+CL0160;61;7686;Commerçant / TNS;Célibataire;Casablanca
+CL0161;35;6573;Privé (Salarié);Marié(e);Marrakech
+CL0162;53;16808;Privé (Salarié);Marié(e);Rabat
+CL0163;29;6599;Privé (Salarié);Marié(e);Agadir
+CL0164;64;8033;Privé (Salarié);Célibataire;Agadir
+CL0165;64;13928;Public / Fonctionnaire;Célibataire;Agadir
+CL0166;58;49072;Profession Libérale;Célibataire;Agadir
+CL0167;42;21685;Privé (Salarié);Marié(e);Meknès
+CL0168;26;8041;Public / Fonctionnaire;Marié(e);Oujda
+CL0169;29;7551;Public / Fonctionnaire;Divorcé(e);Marrakech
+CL0170;23;12633;Privé (Salarié);Marié(e);Marrakech
+CL0171;66;15872;Commerçant / TNS;Célibataire;Tanger
+CL0172;67;16349;Public / Fonctionnaire;Marié(e);Rabat
+CL0173;64;12996;Privé (Salarié);Marié(e);Agadir
+CL0174;35;5574;Public / Fonctionnaire;Marié(e);Meknès
+CL0175;44;9475;Privé (Salarié);Marié(e);Rabat
+CL0176;43;13732;Public / Fonctionnaire;Marié(e);Agadir
+CL0177;44;11684;Commerçant / TNS;Marié(e);Meknès
+CL0178;50;16875;Privé (Salarié);Célibataire;Rabat
+CL0179;31;5122;Retraité;Célibataire;Marrakech
+CL0180;48;13541;Public / Fonctionnaire;Marié(e);Marrakech
+CL0181;31;20725;Privé (Salarié);Célibataire;Oujda
+CL0182;37;17744;Public / Fonctionnaire;Célibataire;Fès
+CL0183;32;5574;Retraité;Célibataire;Oujda
+CL0184;46;30646;Profession Libérale;Marié(e);Casablanca
+CL0185;64;6145;Public / Fonctionnaire;Célibataire;Oujda
+CL0186;30;8763;Commerçant / TNS;Marié(e);Agadir
+CL0187;46;45987;Profession Libérale;Divorcé(e);Tanger
+CL0188;38;18060;Privé (Salarié);Célibataire;Rabat
+CL0189;48;19156;Privé (Salarié);Célibataire;Tanger
+CL0190;49;14146;Public / Fonctionnaire;Célibataire;Fès
+CL0191;59;16645;Public / Fonctionnaire;Marié(e);Casablanca
+CL0192;26;26664;Profession Libérale;Célibataire;Rabat
+CL0193;46;6469;Retraité;Marié(e);Meknès
+CL0194;41;7028;Privé (Salarié);Célibataire;Agadir
+CL0195;58;7629;Privé (Salarié);Marié(e);Casablanca
+CL0196;61;7067;Privé (Salarié);Marié(e);Marrakech
+CL0197;32;10441;Commerçant / TNS;Marié(e);Fès
+CL0198;47;34250;Profession Libérale;Divorcé(e);Casablanca
+CL0199;40;36172;Profession Libérale;Célibataire;Agadir
+CL0200;41;16055;Commerçant / TNS;Marié(e);Oujda
+CL0201;58;17081;Privé (Salarié);Célibataire;Casablanca
+CL0202;32;9624;Public / Fonctionnaire;Marié(e);Oujda
+CL0203;55;13840;Public / Fonctionnaire;Marié(e);Agadir
+CL0204;27;39063;Profession Libérale;Marié(e);Marrakech
+CL0205;57;10819;Privé (Salarié);Célibataire;Rabat
+CL0206;66;14828;Public / Fonctionnaire;Célibataire;Meknès
+CL0207;56;13878;Public / Fonctionnaire;Marié(e);Marrakech
+CL0208;55;15546;Commerçant / TNS;Marié(e);Oujda
+CL0209;43;14942;Public / Fonctionnaire;Célibataire;Oujda
+CL0210;39;6833;Public / Fonctionnaire;Marié(e);Meknès
+CL0211;44;6711;Privé (Salarié);Célibataire;Rabat
+CL0212;59;9353;Commerçant / TNS;Marié(e);Casablanca
+CL0213;37;27096;Commerçant / TNS;Marié(e);Meknès
+CL0214;57;12979;Public / Fonctionnaire;Marié(e);Fès
+CL0215;50;26292;Commerçant / TNS;Célibataire;Fès
+CL0216;29;15477;Public / Fonctionnaire;Marié(e);Agadir
+CL0217;54;11715;Privé (Salarié);Célibataire;Marrakech
+CL0218;33;13442;Commerçant / TNS;Divorcé(e);Oujda
+CL0219;32;19507;Privé (Salarié);Célibataire;Rabat
+CL0220;31;16762;Profession Libérale;Marié(e);Agadir
+CL0221;36;20350;Commerçant / TNS;Divorcé(e);Marrakech
+CL0222;35;16112;Privé (Salarié);Marié(e);Marrakech
+CL0223;47;12601;Public / Fonctionnaire;Marié(e);Agadir
+CL0224;24;16652;Privé (Salarié);Marié(e);Tanger
+CL0225;57;11622;Public / Fonctionnaire;Divorcé(e);Marrakech
+CL0226;29;5981;Public / Fonctionnaire;Marié(e);Tanger
+CL0227;43;3653;Retraité;Marié(e);Fès
+CL0228;40;11617;Privé (Salarié);Marié(e);Fès
+CL0229;25;16524;Profession Libérale;Marié(e);Marrakech
+CL0230;64;6120;Privé (Salarié);Marié(e);Fès
+CL0231;61;19548;Commerçant / TNS;Marié(e);Rabat
+CL0232;63;6343;Privé (Salarié);Célibataire;Tanger
+CL0233;33;9136;Privé (Salarié);Célibataire;Tanger
+CL0234;61;5240;Privé (Salarié);Célibataire;Marrakech
+CL0235;46;5560;Public / Fonctionnaire;Célibataire;Fès
+CL0236;41;13630;Commerçant / TNS;Célibataire;Meknès
+CL0237;26;7139;Public / Fonctionnaire;Marié(e);Oujda
+CL0238;48;11685;Public / Fonctionnaire;Célibataire;Agadir
+CL0239;60;16312;Privé (Salarié);Marié(e);Agadir
+CL0240;64;13470;Public / Fonctionnaire;Célibataire;Tanger
+CL0241;54;4752;Retraité;Célibataire;Marrakech
+CL0242;61;7703;Retraité;Marié(e);Marrakech
+CL0243;67;11863;Retraité;Marié(e);Rabat
+CL0244;58;13650;Privé (Salarié);Célibataire;Casablanca
+CL0245;62;9049;Public / Fonctionnaire;Marié(e);Oujda
+CL0246;59;7697;Retraité;Marié(e);Casablanca
+CL0247;55;20314;Privé (Salarié);Célibataire;Tanger
+CL0248;58;7590;Retraité;Célibataire;Agadir
+CL0249;25;10460;Retraité;Divorcé(e);Rabat
+CL0250;31;36520;Profession Libérale;Marié(e);Rabat
+CL0251;30;5829;Public / Fonctionnaire;Marié(e);Rabat
+CL0252;55;7640;Privé (Salarié);Marié(e);Tanger
+CL0253;28;43470;Profession Libérale;Célibataire;Casablanca
+CL0254;63;5341;Privé (Salarié);Marié(e);Agadir
+CL0255;61;17355;Public / Fonctionnaire;Célibataire;Rabat
+CL0256;26;4338;Privé (Salarié);Marié(e);Agadir
+CL0257;35;9395;Retraité;Marié(e);Fès
+CL0258;24;16754;Commerçant / TNS;Marié(e);Marrakech
+CL0259;27;15344;Privé (Salarié);Célibataire;Marrakech
+CL0260;66;7250;Public / Fonctionnaire;Célibataire;Agadir
+CL0261;49;6421;Privé (Salarié);Marié(e);Meknès
+CL0262;54;10619;Retraité;Marié(e);Meknès
+CL0263;43;14401;Public / Fonctionnaire;Marié(e);Tanger
+CL0264;30;9319;Privé (Salarié);Célibataire;Tanger
+CL0265;60;30896;Profession Libérale;Marié(e);Marrakech
+CL0266;30;27493;Commerçant / TNS;Célibataire;Fès
+CL0267;25;26271;Commerçant / TNS;Divorcé(e);Oujda
+CL0268;66;16418;Commerçant / TNS;Célibataire;Casablanca
+CL0269;25;17849;Privé (Salarié);Marié(e);Casablanca
+CL0270;44;13738;Public / Fonctionnaire;Célibataire;Tanger
+CL0271;28;42935;Profession Libérale;Divorcé(e);Fès
+CL0272;24;44711;Profession Libérale;Marié(e);Tanger
+CL0273;45;19806;Profession Libérale;Célibataire;Oujda
+CL0274;66;9413;Retraité;Célibataire;Casablanca
+CL0275;24;20774;Privé (Salarié);Célibataire;Agadir
+CL0276;60;16045;Privé (Salarié);Célibataire;Tanger
+CL0277;39;8930;Commerçant / TNS;Divorcé(e);Rabat
+CL0278;57;12820;Privé (Salarié);Marié(e);Agadir
+CL0279;56;28570;Commerçant / TNS;Marié(e);Oujda
+CL0280;45;8732;Commerçant / TNS;Marié(e);Oujda
+CL0281;52;26122;Profession Libérale;Marié(e);Tanger
+CL0282;30;19023;Privé (Salarié);Célibataire;Marrakech
+CL0283;44;12007;Privé (Salarié);Célibataire;Tanger
+CL0284;66;7021;Public / Fonctionnaire;Marié(e);Marrakech
+CL0285;58;13018;Privé (Salarié);Divorcé(e);Oujda
+CL0286;27;7000;Public / Fonctionnaire;Célibataire;Fès
+CL0287;35;10737;Privé (Salarié);Célibataire;Oujda
+CL0288;51;7294;Privé (Salarié);Marié(e);Casablanca
+CL0289;53;10585;Public / Fonctionnaire;Divorcé(e);Agadir
+CL0290;38;8497;Privé (Salarié);Célibataire;Agadir
+CL0291;64;6966;Public / Fonctionnaire;Marié(e);Meknès
+CL0292;52;9061;Public / Fonctionnaire;Marié(e);Meknès
+CL0293;38;15614;Profession Libérale;Célibataire;Oujda
+CL0294;34;13374;Privé (Salarié);Célibataire;Casablanca
+CL0295;39;8723;Public / Fonctionnaire;Marié(e);Meknès
+CL0296;38;6667;Privé (Salarié);Divorcé(e);Agadir
+CL0297;34;28864;Commerçant / TNS;Célibataire;Tanger
+CL0298;30;5630;Public / Fonctionnaire;Marié(e);Fès
+CL0299;42;6983;Privé (Salarié);Marié(e);Fès
+CL0300;25;9778;Public / Fonctionnaire;Marié(e);Casablanca
+CL0301;38;12626;Public / Fonctionnaire;Marié(e);Oujda
+CL0302;52;16651;Privé (Salarié);Marié(e);Meknès
+CL0303;67;12230;Privé (Salarié);Marié(e);Tanger
+CL0304;45;10640;Privé (Salarié);Marié(e);Fès
+CL0305;50;16279;Commerçant / TNS;Marié(e);Fès
+CL0306;62;8968;Retraité;Marié(e);Rabat
+CL0307;27;19317;Privé (Salarié);Marié(e);Oujda
+CL0308;42;21304;Privé (Salarié);Célibataire;Rabat
+CL0309;62;12064;Commerçant / TNS;Marié(e);Agadir
+CL0310;66;16461;Public / Fonctionnaire;Marié(e);Fès
+CL0311;23;19520;Privé (Salarié);Célibataire;Casablanca
+CL0312;52;17803;Public / Fonctionnaire;Marié(e);Marrakech
+CL0313;43;14184;Public / Fonctionnaire;Marié(e);Marrakech
+CL0314;42;6741;Retraité;Célibataire;Tanger
+CL0315;28;15545;Profession Libérale;Marié(e);Fès
+CL0316;44;8846;Commerçant / TNS;Célibataire;Fès
+CL0317;40;13996;Privé (Salarié);Célibataire;Agadir
+CL0318;30;16904;Public / Fonctionnaire;Marié(e);Fès
+CL0319;61;9310;Public / Fonctionnaire;Célibataire;Casablanca
+CL0320;54;12706;Public / Fonctionnaire;Marié(e);Rabat
+CL0321;55;13005;Privé (Salarié);Marié(e);Fès
+CL0322;38;20871;Commerçant / TNS;Marié(e);Fès
+CL0323;34;16816;Commerçant / TNS;Marié(e);Agadir
+CL0324;60;7532;Public / Fonctionnaire;Célibataire;Oujda
+CL0325;56;11936;Retraité;Marié(e);Meknès
+CL0326;36;17484;Commerçant / TNS;Célibataire;Oujda
+CL0327;58;4271;Privé (Salarié);Marié(e);Agadir
+CL0328;55;14616;Privé (Salarié);Divorcé(e);Oujda
+CL0329;45;8361;Privé (Salarié);Célibataire;Agadir
+CL0330;67;12569;Public / Fonctionnaire;Marié(e);Casablanca
+CL0331;24;21304;Privé (Salarié);Marié(e);Tanger
+CL0332;63;29074;Commerçant / TNS;Marié(e);Fès
+CL0333;43;8930;Public / Fonctionnaire;Marié(e);Agadir
+CL0334;24;9935;Public / Fonctionnaire;Célibataire;Agadir
+CL0335;49;16316;Public / Fonctionnaire;Marié(e);Meknès
+CL0336;31;9260;Public / Fonctionnaire;Célibataire;Agadir
+CL0337;23;17050;Profession Libérale;Marié(e);Marrakech
+CL0338;33;16192;Commerçant / TNS;Divorcé(e);Tanger
+CL0339;25;5165;Privé (Salarié);Marié(e);Fès
+CL0340;45;14067;Public / Fonctionnaire;Marié(e);Fès
+CL0341;48;6033;Privé (Salarié);Célibataire;Meknès
+CL0342;26;4145;Privé (Salarié);Marié(e);Casablanca
+CL0343;40;9888;Public / Fonctionnaire;Marié(e);Fès
+CL0344;28;11832;Privé (Salarié);Célibataire;Marrakech
+CL0345;57;18286;Privé (Salarié);Marié(e);Fès
+CL0346;44;6632;Privé (Salarié);Célibataire;Marrakech
+CL0347;65;8494;Privé (Salarié);Marié(e);Tanger
+CL0348;37;13556;Public / Fonctionnaire;Marié(e);Tanger
+CL0349;44;13155;Privé (Salarié);Marié(e);Rabat
+CL0350;59;14426;Privé (Salarié);Célibataire;Rabat
+CL0351;64;14233;Privé (Salarié);Marié(e);Marrakech
+CL0352;34;16828;Profession Libérale;Marié(e);Casablanca
+CL0353;64;16760;Commerçant / TNS;Divorcé(e);Fès
+CL0354;60;14630;Public / Fonctionnaire;Marié(e);Agadir
+CL0355;40;10305;Public / Fonctionnaire;Célibataire;Fès
+CL0356;67;4806;Privé (Salarié);Marié(e);Rabat
+CL0357;57;15155;Public / Fonctionnaire;Marié(e);Oujda
+CL0358;52;12202;Privé (Salarié);Marié(e);Agadir
+CL0359;46;5368;Retraité;Marié(e);Marrakech
+CL0360;64;18561;Privé (Salarié);Marié(e);Agadir
+CL0361;52;19512;Privé (Salarié);Marié(e);Oujda
+CL0362;36;18899;Privé (Salarié);Marié(e);Fès
+CL0363;28;20220;Privé (Salarié);Célibataire;Fès
+CL0364;25;19934;Privé (Salarié);Célibataire;Casablanca
+CL0365;38;8929;Retraité;Célibataire;Meknès
+CL0366;29;13076;Privé (Salarié);Célibataire;Agadir
+CL0367;36;7064;Retraité;Marié(e);Rabat
+CL0368;31;4889;Retraité;Marié(e);Oujda
+CL0369;37;17093;Public / Fonctionnaire;Marié(e);Oujda
+CL0370;43;12774;Public / Fonctionnaire;Marié(e);Oujda
+CL0371;57;6324;Public / Fonctionnaire;Divorcé(e);Rabat
+CL0372;24;7765;Public / Fonctionnaire;Marié(e);Meknès
+CL0373;49;6436;Public / Fonctionnaire;Marié(e);Fès
+CL0374;24;15245;Commerçant / TNS;Marié(e);Casablanca
+CL0375;57;11902;Public / Fonctionnaire;Marié(e);Casablanca
+CL0376;40;18199;Privé (Salarié);Célibataire;Rabat
+CL0377;36;30876;Profession Libérale;Marié(e);Casablanca
+CL0378;42;7296;Public / Fonctionnaire;Divorcé(e);Oujda
+CL0379;40;23245;Profession Libérale;Marié(e);Tanger
+CL0380;32;12714;Public / Fonctionnaire;Célibataire;Meknès
+CL0381;47;6226;Public / Fonctionnaire;Marié(e);Fès
+CL0382;24;23620;Commerçant / TNS;Marié(e);Tanger
+CL0383;47;17832;Privé (Salarié);Célibataire;Meknès
+CL0384;55;26362;Profession Libérale;Marié(e);Marrakech
+CL0385;58;22797;Commerçant / TNS;Marié(e);Agadir
+CL0386;53;45448;Profession Libérale;Marié(e);Rabat
+CL0387;36;15288;Public / Fonctionnaire;Célibataire;Oujda
+CL0388;23;15606;Public / Fonctionnaire;Marié(e);Casablanca
+CL0389;38;12157;Commerçant / TNS;Marié(e);Marrakech
+CL0390;25;33850;Profession Libérale;Marié(e);Casablanca
+CL0391;57;10812;Retraité;Célibataire;Tanger
+CL0392;63;18551;Privé (Salarié);Marié(e);Fès
+CL0393;28;11906;Privé (Salarié);Marié(e);Fès
+CL0394;47;25760;Commerçant / TNS;Marié(e);Fès
+CL0395;35;11287;Privé (Salarié);Marié(e);Oujda
+CL0396;56;4392;Retraité;Célibataire;Casablanca
+CL0397;30;25222;Profession Libérale;Marié(e);Marrakech
+CL0398;43;8675;Privé (Salarié);Célibataire;Fès
+CL0399;56;6433;Commerçant / TNS;Marié(e);Marrakech
+CL0400;26;22264;Commerçant / TNS;Célibataire;Casablanca
+CL0401;47;17373;Public / Fonctionnaire;Marié(e);Oujda
+CL0402;37;4790;Retraité;Marié(e);Tanger
+CL0403;26;17239;Privé (Salarié);Marié(e);Oujda
+CL0404;67;38874;Profession Libérale;Célibataire;Marrakech
+CL0405;34;14874;Privé (Salarié);Marié(e);Oujda
+CL0406;54;47284;Profession Libérale;Célibataire;Oujda
+CL0407;54;21602;Privé (Salarié);Marié(e);Tanger
+CL0408;50;10516;Public / Fonctionnaire;Divorcé(e);Casablanca
+CL0409;35;10381;Retraité;Célibataire;Casablanca
+CL0410;53;15047;Public / Fonctionnaire;Marié(e);Rabat
+CL0411;36;17774;Privé (Salarié);Marié(e);Oujda
+CL0412;42;4454;Retraité;Célibataire;Casablanca
+CL0413;40;10791;Retraité;Marié(e);Casablanca
+CL0414;51;4974;Privé (Salarié);Marié(e);Meknès
+CL0415;28;8133;Privé (Salarié);Marié(e);Fès
+CL0416;54;18663;Privé (Salarié);Célibataire;Rabat
+CL0417;51;10870;Public / Fonctionnaire;Marié(e);Agadir
+CL0418;65;7972;Privé (Salarié);Marié(e);Rabat
+CL0419;24;9795;Commerçant / TNS;Marié(e);Rabat
+CL0420;45;18413;Commerçant / TNS;Marié(e);Agadir
+CL0421;41;13605;Commerçant / TNS;Marié(e);Meknès
+CL0422;53;12728;Commerçant / TNS;Célibataire;Oujda
+CL0423;27;17079;Public / Fonctionnaire;Célibataire;Tanger
+CL0424;41;13903;Privé (Salarié);Divorcé(e);Casablanca
+CL0425;56;8520;Public / Fonctionnaire;Célibataire;Fès
+CL0426;32;12987;Privé (Salarié);Divorcé(e);Marrakech
+CL0427;47;16880;Privé (Salarié);Marié(e);Oujda
+CL0428;24;24516;Profession Libérale;Célibataire;Agadir
+CL0429;33;18559;Privé (Salarié);Célibataire;Tanger
+CL0430;53;5817;Public / Fonctionnaire;Célibataire;Oujda
+CL0431;37;7896;Public / Fonctionnaire;Divorcé(e);Agadir
+CL0432;31;23046;Commerçant / TNS;Marié(e);Casablanca
+CL0433;45;5591;Privé (Salarié);Marié(e);Meknès
+CL0434;41;16803;Public / Fonctionnaire;Célibataire;Oujda
+CL0435;31;11683;Public / Fonctionnaire;Célibataire;Agadir
+CL0436;57;24814;Commerçant / TNS;Marié(e);Casablanca
+CL0437;43;15688;Public / Fonctionnaire;Célibataire;Casablanca
+CL0438;31;49080;Profession Libérale;Marié(e);Meknès
+CL0439;50;25195;Commerçant / TNS;Marié(e);Rabat
+CL0440;29;12814;Public / Fonctionnaire;Marié(e);Oujda
+CL0441;38;7883;Public / Fonctionnaire;Marié(e);Oujda
+CL0442;38;6739;Retraité;Marié(e);Rabat
+CL0443;55;6139;Privé (Salarié);Divorcé(e);Fès
+CL0444;26;18688;Privé (Salarié);Marié(e);Fès
+CL0445;26;46290;Profession Libérale;Célibataire;Rabat
+CL0446;61;5204;Retraité;Marié(e);Tanger
+CL0447;62;10424;Retraité;Célibataire;Marrakech
+CL0448;39;4862;Commerçant / TNS;Célibataire;Casablanca
+CL0449;59;17481;Privé (Salarié);Divorcé(e);Marrakech
+CL0450;61;9786;Public / Fonctionnaire;Marié(e);Casablanca
+CL0451;51;8238;Commerçant / TNS;Divorcé(e);Rabat
+CL0452;58;6469;Privé (Salarié);Marié(e);Fès
+CL0453;60;20106;Privé (Salarié);Marié(e);Tanger
+CL0454;61;4056;Retraité;Célibataire;Fès
+CL0455;59;14517;Public / Fonctionnaire;Célibataire;Marrakech
+CL0456;57;6808;Privé (Salarié);Marié(e);Fès
+CL0457;29;10650;Public / Fonctionnaire;Marié(e);Rabat
+CL0458;49;18870;Privé (Salarié);Marié(e);Tanger
+CL0459;50;13061;Public / Fonctionnaire;Marié(e);Marrakech
+CL0460;44;8219;Public / Fonctionnaire;Célibataire;Tanger
+CL0461;36;12006;Public / Fonctionnaire;Marié(e);Oujda
+CL0462;29;15700;Privé (Salarié);Marié(e);Casablanca
+CL0463;59;8241;Commerçant / TNS;Célibataire;Fès
+CL0464;44;13766;Privé (Salarié);Marié(e);Tanger
+CL0465;27;7498;Retraité;Marié(e);Meknès
+CL0466;24;20077;Privé (Salarié);Célibataire;Oujda
+CL0467;49;14280;Public / Fonctionnaire;Marié(e);Fès
+CL0468;43;41588;Profession Libérale;Divorcé(e);Casablanca
+CL0469;60;15239;Public / Fonctionnaire;Célibataire;Tanger
+CL0470;37;3794;Retraité;Marié(e);Marrakech
+CL0471;43;15677;Public / Fonctionnaire;Célibataire;Casablanca
+CL0472;32;8843;Retraité;Marié(e);Meknès
+CL0473;45;16809;Public / Fonctionnaire;Marié(e);Tanger
+CL0474;61;24882;Profession Libérale;Célibataire;Agadir
+CL0475;27;5136;Privé (Salarié);Célibataire;Agadir
+CL0476;23;5564;Retraité;Marié(e);Rabat
+CL0477;35;12509;Public / Fonctionnaire;Marié(e);Fès
+CL0478;43;16987;Privé (Salarié);Marié(e);Marrakech
+CL0479;48;8043;Retraité;Célibataire;Rabat
+CL0480;67;5007;Privé (Salarié);Marié(e);Tanger
+CL0481;43;9445;Privé (Salarié);Marié(e);Agadir
+CL0482;40;15206;Commerçant / TNS;Divorcé(e);Agadir
+CL0483;59;18749;Privé (Salarié);Célibataire;Agadir
+CL0484;67;15718;Privé (Salarié);Marié(e);Tanger
+CL0485;54;13439;Privé (Salarié);Marié(e);Agadir
+CL0486;58;4935;Retraité;Marié(e);Casablanca
+CL0487;39;6071;Public / Fonctionnaire;Marié(e);Oujda
+CL0488;57;7882;Public / Fonctionnaire;Célibataire;Tanger
+CL0489;33;8584;Retraité;Marié(e);Marrakech
+CL0490;43;31661;Profession Libérale;Marié(e);Oujda
+CL0491;48;17507;Privé (Salarié);Célibataire;Rabat
+CL0492;26;11059;Privé (Salarié);Marié(e);Marrakech
+CL0493;56;7387;Public / Fonctionnaire;Marié(e);Oujda
+CL0494;40;6765;Public / Fonctionnaire;Célibataire;Meknès
+CL0495;62;11491;Privé (Salarié);Divorcé(e);Agadir
+CL0496;57;18527;Privé (Salarié);Divorcé(e);Meknès
+CL0497;63;21424;Privé (Salarié);Marié(e);Fès
+CL0498;51;14609;Public / Fonctionnaire;Célibataire;Fès
+CL0499;51;11573;Retraité;Marié(e);Oujda
+CL0500;60;6252;Retraité;Marié(e);Meknès
+CL0501;64;29097;Commerçant / TNS;Célibataire;Tanger
+CL0502;43;15383;Privé (Salarié);Marié(e);Marrakech
+CL0503;64;20378;Privé (Salarié);Marié(e);Meknès
+CL0504;35;17353;Profession Libérale;Marié(e);Fès
+CL0505;63;28321;Commerçant / TNS;Marié(e);Meknès
+CL0506;39;10299;Public / Fonctionnaire;Marié(e);Tanger
+CL0507;31;4186;Retraité;Divorcé(e);Meknès
+CL0508;63;39860;Profession Libérale;Marié(e);Marrakech
+CL0509;23;8311;Retraité;Marié(e);Rabat
+CL0510;24;16439;Commerçant / TNS;Marié(e);Tanger
+CL0511;51;6428;Privé (Salarié);Marié(e);Fès
+CL0512;55;15296;Privé (Salarié);Marié(e);Marrakech
+CL0513;32;11313;Retraité;Marié(e);Meknès
+CL0514;62;46598;Profession Libérale;Marié(e);Meknès
+CL0515;43;17691;Public / Fonctionnaire;Marié(e);Rabat
+CL0516;50;16686;Public / Fonctionnaire;Marié(e);Fès
+CL0517;33;15801;Privé (Salarié);Divorcé(e);Fès
+CL0518;56;26745;Profession Libérale;Célibataire;Casablanca
+CL0519;30;6856;Retraité;Célibataire;Fès
+CL0520;44;14207;Public / Fonctionnaire;Marié(e);Rabat
+CL0521;30;18288;Privé (Salarié);Célibataire;Agadir
+CL0522;37;10540;Privé (Salarié);Célibataire;Casablanca
+CL0523;39;3538;Retraité;Célibataire;Casablanca
+CL0524;45;18342;Profession Libérale;Célibataire;Meknès
+CL0525;46;25396;Profession Libérale;Célibataire;Meknès
+CL0526;67;21482;Privé (Salarié);Divorcé(e);Fès
+CL0527;41;17998;Privé (Salarié);Célibataire;Casablanca
+CL0528;27;8655;Public / Fonctionnaire;Marié(e);Oujda
+CL0529;54;8593;Public / Fonctionnaire;Marié(e);Meknès
+CL0530;66;26722;Profession Libérale;Divorcé(e);Rabat
+CL0531;23;37042;Profession Libérale;Célibataire;Oujda
+CL0532;45;7278;Retraité;Marié(e);Meknès
+CL0533;59;6396;Retraité;Marié(e);Tanger
+CL0534;30;15645;Privé (Salarié);Marié(e);Tanger
+CL0535;35;19583;Commerçant / TNS;Marié(e);Meknès
+CL0536;30;4488;Retraité;Marié(e);Casablanca
+CL0537;45;31335;Profession Libérale;Célibataire;Agadir
+CL0538;65;17718;Public / Fonctionnaire;Marié(e);Agadir
+CL0539;23;20133;Privé (Salarié);Marié(e);Casablanca
+CL0540;67;7182;Public / Fonctionnaire;Marié(e);Marrakech
+CL0541;46;9126;Retraité;Divorcé(e);Agadir
+CL0542;57;11424;Privé (Salarié);Célibataire;Tanger
+CL0543;46;17655;Public / Fonctionnaire;Divorcé(e);Rabat
+CL0544;39;21817;Commerçant / TNS;Célibataire;Casablanca
+CL0545;27;15425;Privé (Salarié);Célibataire;Fès
+CL0546;42;5980;Privé (Salarié);Célibataire;Tanger
+CL0547;43;15547;Public / Fonctionnaire;Célibataire;Rabat
+CL0548;62;23940;Commerçant / TNS;Marié(e);Rabat
+CL0549;53;12984;Privé (Salarié);Célibataire;Casablanca
+CL0550;58;21675;Commerçant / TNS;Célibataire;Rabat
+CL0551;33;19883;Privé (Salarié);Divorcé(e);Casablanca
+CL0552;37;41385;Profession Libérale;Marié(e);Agadir
+CL0553;41;9390;Privé (Salarié);Marié(e);Meknès
+CL0554;29;5607;Privé (Salarié);Marié(e);Tanger
+CL0555;50;36563;Profession Libérale;Marié(e);Marrakech
+CL0556;65;10573;Privé (Salarié);Célibataire;Meknès
+CL0557;27;6484;Public / Fonctionnaire;Marié(e);Tanger
+CL0558;27;11276;Public / Fonctionnaire;Marié(e);Casablanca
+CL0559;52;8176;Commerçant / TNS;Célibataire;Tanger
+CL0560;54;7380;Privé (Salarié);Marié(e);Agadir
+CL0561;30;13211;Commerçant / TNS;Célibataire;Casablanca
+CL0562;32;14282;Public / Fonctionnaire;Célibataire;Meknès
+CL0563;60;6550;Public / Fonctionnaire;Marié(e);Fès
+CL0564;54;9133;Public / Fonctionnaire;Marié(e);Fès
+CL0565;50;10342;Privé (Salarié);Marié(e);Oujda
+CL0566;39;21343;Privé (Salarié);Marié(e);Oujda
+CL0567;53;10059;Privé (Salarié);Célibataire;Tanger
+CL0568;30;12884;Privé (Salarié);Célibataire;Fès
+CL0569;62;9155;Retraité;Marié(e);Casablanca
+CL0570;47;16091;Privé (Salarié);Marié(e);Rabat
+CL0571;31;19251;Privé (Salarié);Célibataire;Casablanca
+CL0572;24;28609;Commerçant / TNS;Marié(e);Rabat
+CL0573;37;4526;Privé (Salarié);Célibataire;Meknès
+CL0574;25;7224;Privé (Salarié);Marié(e);Marrakech
+CL0575;58;26536;Profession Libérale;Célibataire;Rabat
+CL0576;26;5375;Retraité;Marié(e);Fès
+CL0577;36;7263;Public / Fonctionnaire;Marié(e);Casablanca
+CL0578;63;9297;Retraité;Célibataire;Meknès
+CL0579;63;13208;Privé (Salarié);Marié(e);Fès
+CL0580;47;12599;Public / Fonctionnaire;Marié(e);Meknès
+CL0581;32;9109;Privé (Salarié);Célibataire;Marrakech
+CL0582;43;10144;Retraité;Célibataire;Agadir
+CL0583;58;20500;Privé (Salarié);Célibataire;Casablanca
+CL0584;34;6433;Privé (Salarié);Célibataire;Tanger
+CL0585;49;20967;Privé (Salarié);Marié(e);Casablanca
+CL0586;62;14086;Public / Fonctionnaire;Marié(e);Oujda
+CL0587;24;9288;Public / Fonctionnaire;Marié(e);Marrakech
+CL0588;35;16460;Public / Fonctionnaire;Célibataire;Casablanca
+CL0589;54;9667;Public / Fonctionnaire;Célibataire;Oujda
+CL0590;53;17552;Public / Fonctionnaire;Célibataire;Tanger
+CL0591;38;13965;Public / Fonctionnaire;Marié(e);Rabat
+CL0592;54;21773;Privé (Salarié);Marié(e);Meknès
+CL0593;54;17258;Public / Fonctionnaire;Célibataire;Tanger
+CL0594;56;12357;Privé (Salarié);Marié(e);Fès
+CL0595;33;41143;Profession Libérale;Marié(e);Marrakech
+CL0596;32;10154;Privé (Salarié);Marié(e);Rabat
+CL0597;37;26304;Commerçant / TNS;Marié(e);Fès
+CL0598;39;14420;Public / Fonctionnaire;Marié(e);Fès
+CL0599;62;7543;Public / Fonctionnaire;Marié(e);Marrakech
+CL0600;40;9697;Public / Fonctionnaire;Marié(e);Rabat
+CL0601;31;8996;Public / Fonctionnaire;Marié(e);Agadir
+CL0602;47;6278;Public / Fonctionnaire;Célibataire;Fès
+CL0603;62;5713;Public / Fonctionnaire;Célibataire;Fès
+CL0604;36;9262;Public / Fonctionnaire;Célibataire;Rabat
+CL0605;47;15268;Public / Fonctionnaire;Marié(e);Casablanca
+CL0606;44;14640;Privé (Salarié);Célibataire;Fès
+CL0607;52;12231;Public / Fonctionnaire;Divorcé(e);Meknès
+CL0608;42;9791;Privé (Salarié);Marié(e);Rabat
+CL0609;43;19822;Privé (Salarié);Marié(e);Fès
+CL0610;66;13283;Commerçant / TNS;Célibataire;Marrakech
+CL0611;54;8220;Public / Fonctionnaire;Marié(e);Tanger
+CL0612;43;13405;Commerçant / TNS;Marié(e);Meknès
+CL0613;57;13127;Privé (Salarié);Marié(e);Oujda
+CL0614;54;11547;Public / Fonctionnaire;Célibataire;Oujda
+CL0615;52;21368;Profession Libérale;Marié(e);Tanger
+CL0616;61;5449;Retraité;Célibataire;Oujda
+CL0617;34;12232;Public / Fonctionnaire;Célibataire;Tanger
+CL0618;63;13333;Public / Fonctionnaire;Marié(e);Fès
+CL0619;40;30525;Profession Libérale;Marié(e);Meknès
+CL0620;43;27898;Commerçant / TNS;Marié(e);Meknès
+CL0621;35;5589;Public / Fonctionnaire;Marié(e);Casablanca
+CL0622;43;7209;Public / Fonctionnaire;Marié(e);Tanger
+CL0623;30;14361;Privé (Salarié);Marié(e);Meknès
+CL0624;62;20369;Privé (Salarié);Célibataire;Casablanca
+CL0625;29;7041;Privé (Salarié);Divorcé(e);Rabat
+CL0626;45;4105;Privé (Salarié);Célibataire;Casablanca
+CL0627;66;13078;Privé (Salarié);Divorcé(e);Marrakech
+CL0628;54;29503;Commerçant / TNS;Marié(e);Agadir
+CL0629;33;7395;Public / Fonctionnaire;Célibataire;Fès
+CL0630;44;11590;Public / Fonctionnaire;Marié(e);Rabat
+CL0631;44;29392;Commerçant / TNS;Marié(e);Agadir
+CL0632;65;16925;Profession Libérale;Marié(e);Agadir
+CL0633;47;10917;Privé (Salarié);Divorcé(e);Rabat
+CL0634;44;4552;Privé (Salarié);Divorcé(e);Marrakech
+CL0635;50;14407;Public / Fonctionnaire;Marié(e);Casablanca
+CL0636;51;7911;Privé (Salarié);Marié(e);Fès
+CL0637;35;7389;Privé (Salarié);Divorcé(e);Casablanca
+CL0638;40;14799;Public / Fonctionnaire;Marié(e);Meknès
+CL0639;24;17898;Public / Fonctionnaire;Célibataire;Casablanca
+CL0640;51;6430;Privé (Salarié);Célibataire;Oujda
+CL0641;43;15746;Public / Fonctionnaire;Marié(e);Rabat
+CL0642;37;4458;Privé (Salarié);Divorcé(e);Fès
+CL0643;49;5707;Public / Fonctionnaire;Marié(e);Casablanca
+CL0644;53;4899;Privé (Salarié);Marié(e);Fès
+CL0645;37;17153;Public / Fonctionnaire;Célibataire;Fès
+CL0646;45;42961;Profession Libérale;Célibataire;Meknès
+CL0647;46;20405;Privé (Salarié);Marié(e);Meknès
+CL0648;66;13101;Commerçant / TNS;Célibataire;Rabat
+CL0649;35;5394;Commerçant / TNS;Célibataire;Marrakech
+CL0650;44;4514;Privé (Salarié);Célibataire;Oujda
+CL0651;65;12794;Public / Fonctionnaire;Marié(e);Agadir
+CL0652;59;8109;Privé (Salarié);Divorcé(e);Fès
+CL0653;55;17258;Privé (Salarié);Célibataire;Marrakech
+CL0654;25;19813;Commerçant / TNS;Marié(e);Agadir
+CL0655;41;19349;Privé (Salarié);Marié(e);Agadir
+CL0656;45;12679;Public / Fonctionnaire;Divorcé(e);Oujda
+CL0657;51;15826;Public / Fonctionnaire;Célibataire;Rabat
+CL0658;52;15787;Privé (Salarié);Marié(e);Agadir
+CL0659;61;5560;Privé (Salarié);Marié(e);Oujda
+CL0660;66;17612;Privé (Salarié);Marié(e);Agadir
+CL0661;47;21650;Privé (Salarié);Marié(e);Fès
+CL0662;59;7138;Retraité;Célibataire;Fès
+CL0663;30;8780;Privé (Salarié);Marié(e);Tanger
+CL0664;64;7427;Public / Fonctionnaire;Marié(e);Marrakech
+CL0665;38;17496;Public / Fonctionnaire;Célibataire;Casablanca
+CL0666;30;17394;Public / Fonctionnaire;Marié(e);Oujda
+CL0667;23;7856;Public / Fonctionnaire;Célibataire;Meknès
+CL0668;66;10290;Public / Fonctionnaire;Marié(e);Oujda
+CL0669;27;16027;Public / Fonctionnaire;Marié(e);Casablanca
+CL0670;25;5806;Public / Fonctionnaire;Marié(e);Marrakech
+CL0671;23;13479;Public / Fonctionnaire;Marié(e);Meknès
+CL0672;26;35049;Profession Libérale;Marié(e);Casablanca
+CL0673;62;15681;Public / Fonctionnaire;Marié(e);Tanger
+CL0674;57;11057;Privé (Salarié);Marié(e);Meknès
+CL0675;54;20082;Privé (Salarié);Marié(e);Fès
+CL0676;64;4161;Retraité;Marié(e);Casablanca
+CL0677;56;10144;Public / Fonctionnaire;Célibataire;Oujda
+CL0678;65;19711;Privé (Salarié);Marié(e);Meknès
+CL0679;47;6420;Retraité;Divorcé(e);Tanger
+CL0680;32;40658;Profession Libérale;Célibataire;Oujda
+CL0681;43;29025;Profession Libérale;Marié(e);Agadir
+CL0682;61;14446;Public / Fonctionnaire;Divorcé(e);Meknès
+CL0683;49;17822;Public / Fonctionnaire;Célibataire;Meknès
+CL0684;49;17232;Commerçant / TNS;Marié(e);Tanger
+CL0685;24;9736;Retraité;Marié(e);Agadir
+CL0686;63;20309;Privé (Salarié);Marié(e);Casablanca
+CL0687;35;17518;Privé (Salarié);Célibataire;Rabat
+CL0688;31;5852;Public / Fonctionnaire;Célibataire;Casablanca
+CL0689;58;29978;Commerçant / TNS;Marié(e);Agadir
+CL0690;44;17580;Public / Fonctionnaire;Marié(e);Marrakech
+CL0691;64;11005;Privé (Salarié);Marié(e);Oujda
+CL0692;48;18036;Privé (Salarié);Marié(e);Tanger
+CL0693;34;20542;Privé (Salarié);Célibataire;Casablanca
+CL0694;39;15669;Public / Fonctionnaire;Marié(e);Meknès
+CL0695;36;6456;Public / Fonctionnaire;Célibataire;Tanger
+CL0696;36;6071;Privé (Salarié);Divorcé(e);Fès
+CL0697;56;14095;Public / Fonctionnaire;Marié(e);Agadir
+CL0698;42;19140;Privé (Salarié);Marié(e);Oujda
+CL0699;33;16471;Public / Fonctionnaire;Divorcé(e);Casablanca
+CL0700;38;7453;Privé (Salarié);Célibataire;Tanger
+CL0701;53;10675;Privé (Salarié);Marié(e);Oujda
+CL0702;28;6455;Public / Fonctionnaire;Célibataire;Casablanca
+CL0703;41;10295;Privé (Salarié);Divorcé(e);Tanger
+CL0704;59;7212;Public / Fonctionnaire;Célibataire;Meknès
+CL0705;26;10203;Public / Fonctionnaire;Marié(e);Fès
+CL0706;26;10063;Retraité;Marié(e);Fès
+CL0707;42;16003;Privé (Salarié);Célibataire;Marrakech
+CL0708;32;41958;Profession Libérale;Marié(e);Tanger
+CL0709;46;15133;Public / Fonctionnaire;Marié(e);Casablanca
+CL0710;57;15671;Commerçant / TNS;Marié(e);Fès
+CL0711;48;17082;Commerçant / TNS;Célibataire;Agadir
+CL0712;59;16201;Privé (Salarié);Célibataire;Fès
+CL0713;60;21778;Privé (Salarié);Célibataire;Rabat
+CL0714;43;16473;Privé (Salarié);Marié(e);Rabat
+CL0715;62;13461;Privé (Salarié);Marié(e);Fès
+CL0716;61;8232;Retraité;Célibataire;Tanger
+CL0717;43;48297;Profession Libérale;Marié(e);Marrakech
+CL0718;32;6458;Retraité;Marié(e);Fès
+CL0719;60;13404;Public / Fonctionnaire;Célibataire;Meknès
+CL0720;26;24475;Commerçant / TNS;Marié(e);Oujda
+CL0721;67;10395;Retraité;Célibataire;Casablanca
+CL0722;42;17061;Public / Fonctionnaire;Célibataire;Marrakech
+CL0723;39;14631;Public / Fonctionnaire;Marié(e);Meknès
+CL0724;29;5025;Commerçant / TNS;Célibataire;Marrakech
+CL0725;26;20385;Privé (Salarié);Marié(e);Meknès
+CL0726;51;48142;Profession Libérale;Marié(e);Casablanca
+CL0727;36;16032;Public / Fonctionnaire;Marié(e);Casablanca
+CL0728;25;16697;Commerçant / TNS;Marié(e);Rabat
+CL0729;46;16744;Public / Fonctionnaire;Marié(e);Tanger
+CL0730;59;10148;Public / Fonctionnaire;Marié(e);Meknès
+CL0731;38;7865;Public / Fonctionnaire;Marié(e);Oujda
+CL0732;26;45523;Profession Libérale;Marié(e);Rabat
+CL0733;46;6146;Commerçant / TNS;Marié(e);Meknès
+CL0734;56;4013;Privé (Salarié);Marié(e);Rabat
+CL0735;52;8599;Privé (Salarié);Célibataire;Casablanca
+CL0736;40;18814;Profession Libérale;Célibataire;Marrakech
+CL0737;41;17125;Privé (Salarié);Célibataire;Agadir
+CL0738;53;41616;Profession Libérale;Marié(e);Rabat
+CL0739;41;6113;Privé (Salarié);Marié(e);Meknès
+CL0740;41;14238;Privé (Salarié);Divorcé(e);Meknès
+CL0741;44;17760;Privé (Salarié);Marié(e);Agadir
+CL0742;46;16588;Privé (Salarié);Marié(e);Tanger
+CL0743;67;27946;Commerçant / TNS;Célibataire;Oujda
+CL0744;34;7374;Privé (Salarié);Marié(e);Casablanca
+CL0745;52;11930;Public / Fonctionnaire;Marié(e);Meknès
+CL0746;60;48397;Profession Libérale;Divorcé(e);Fès
+CL0747;53;20653;Privé (Salarié);Célibataire;Marrakech
+CL0748;58;14831;Privé (Salarié);Marié(e);Rabat
+CL0749;41;9224;Retraité;Marié(e);Tanger
+CL0750;67;15083;Privé (Salarié);Marié(e);Oujda
+CL0751;58;8932;Public / Fonctionnaire;Marié(e);Agadir
+CL0752;52;9776;Retraité;Marié(e);Marrakech
+CL0753;55;19635;Privé (Salarié);Célibataire;Casablanca
+CL0754;40;9895;Privé (Salarié);Marié(e);Tanger
+CL0755;50;12615;Public / Fonctionnaire;Marié(e);Oujda
+CL0756;33;27540;Commerçant / TNS;Marié(e);Rabat
+CL0757;67;14552;Privé (Salarié);Marié(e);Rabat
+CL0758;55;20959;Privé (Salarié);Célibataire;Agadir
+CL0759;39;21099;Profession Libérale;Célibataire;Fès
+CL0760;28;13999;Commerçant / TNS;Divorcé(e);Agadir
+CL0761;26;8692;Public / Fonctionnaire;Marié(e);Casablanca
+CL0762;42;7178;Privé (Salarié);Divorcé(e);Tanger
+CL0763;49;11552;Public / Fonctionnaire;Célibataire;Tanger
+CL0764;37;23618;Commerçant / TNS;Marié(e);Meknès
+CL0765;28;11616;Public / Fonctionnaire;Marié(e);Fès
+CL0766;36;19563;Privé (Salarié);Divorcé(e);Fès
+CL0767;33;8068;Commerçant / TNS;Célibataire;Tanger
+CL0768;61;24847;Profession Libérale;Marié(e);Tanger
+CL0769;31;18135;Privé (Salarié);Marié(e);Marrakech
+CL0770;48;32774;Profession Libérale;Célibataire;Oujda
+CL0771;38;7242;Public / Fonctionnaire;Marié(e);Marrakech
+CL0772;27;33309;Profession Libérale;Marié(e);Marrakech
+CL0773;32;6119;Public / Fonctionnaire;Divorcé(e);Fès
+CL0774;25;21658;Privé (Salarié);Marié(e);Meknès
+CL0775;35;21840;Commerçant / TNS;Célibataire;Rabat
+CL0776;65;7439;Public / Fonctionnaire;Célibataire;Marrakech
+CL0777;52;9453;Public / Fonctionnaire;Marié(e);Meknès
+CL0778;67;20501;Commerçant / TNS;Célibataire;Agadir
+CL0779;28;5468;Commerçant / TNS;Marié(e);Casablanca
+CL0780;39;18846;Privé (Salarié);Marié(e);Marrakech
+CL0781;67;4781;Commerçant / TNS;Divorcé(e);Agadir
+CL0782;41;19360;Privé (Salarié);Divorcé(e);Rabat
+CL0783;64;11762;Public / Fonctionnaire;Marié(e);Casablanca
+CL0784;57;5058;Privé (Salarié);Divorcé(e);Casablanca
+CL0785;48;9793;Public / Fonctionnaire;Marié(e);Rabat
+CL0786;27;8678;Retraité;Marié(e);Marrakech
+CL0787;51;10980;Privé (Salarié);Célibataire;Fès
+CL0788;59;13200;Privé (Salarié);Marié(e);Rabat
+CL0789;42;5229;Privé (Salarié);Marié(e);Rabat
+CL0790;43;8085;Retraité;Marié(e);Rabat
+CL0791;32;13967;Public / Fonctionnaire;Marié(e);Casablanca
+CL0792;27;6289;Privé (Salarié);Marié(e);Oujda
+CL0793;58;5239;Privé (Salarié);Marié(e);Meknès
+CL0794;28;9370;Privé (Salarié);Célibataire;Agadir
+CL0795;48;5625;Public / Fonctionnaire;Divorcé(e);Fès
+CL0796;26;38857;Profession Libérale;Marié(e);Marrakech
+CL0797;61;8842;Retraité;Marié(e);Marrakech
+CL0798;61;10638;Privé (Salarié);Marié(e);Agadir
+CL0799;57;11070;Commerçant / TNS;Célibataire;Meknès
+CL0800;23;6749;Retraité;Marié(e);Rabat
